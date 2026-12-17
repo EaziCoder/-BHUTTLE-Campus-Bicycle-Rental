@@ -8,7 +8,7 @@ The project explores the possibility of introducing a bicycle-sharing system wit
 
 Live Prototype
 
-"Click here to explore BHUTTLE" (https://bhuttle.vercel.app)
+ (https://bhuttle.vercel.app)
 
 Project Objectives
 
